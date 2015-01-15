@@ -9,6 +9,7 @@ MerchantAPI api = Merchants.get();
 // Create a new merchant
 Merchant merchant = api.newMerchant("My Name");
 // Add some offers
+// Arg: 1=result; 2=first offer item; 3=(optional)second offer item
 merchant.addOffer(api.newOffer(new ItemStack(Material.EMERALD, 10), new ItemStack(Material.DIAMOND, 3));
 merchant.addOffer(api.newOffer(new ItemStack(Material.EMERALD, 30), new ItemStack(Material.DIAMOND, 3), new ItemStack(Material.STONE, 64));
 // Open the inventory for a player
