@@ -16,3 +16,16 @@ merchant.addOffer(api.newOffer(new ItemStack(Material.EMERALD, 30), new ItemStac
 Player player = ...; // Access by any way
 merchant.addCustomer(player);
 ```
+
+### How can I use the merchant trade listener?
+```java
+Merchant merchant = ...; // Access by any way
+merchant.addListener(new MerchantTradeListener() {
+
+	@Override
+	public void onTrade(Merchant merchant, MerchantOffer offer, Player customer) {
+		// Do stuff
+	}
+
+});
+```
