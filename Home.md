@@ -13,7 +13,7 @@ Example:
 |----------------------|--------------|------|
 | 1.8    | v1800 ||
 | 1.7.10 | v1710 ||
-| 1.7.9  | v1709 | No implementation available for build 9 of minecraft version 1.7 |
+| 1.7.9  | v1709 | Not available |
 | 1.3.2  | v1320 ||
 
 ### How to use it?
