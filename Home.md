@@ -6,6 +6,7 @@ The merchants api is a expansion of the bukkit api to be able to create custom m
 You can find the builds for the api and all the implementation versions are in this [dropbox](https://www.dropbox.com/sh/3fk9117ja3m2lgj/AAA-Coe9653KoUpy1VQZpn3aa?dl=0).
 #### Which download do I chose?
 It depends on the minecraft version, for the older minor versions is only a implementation for the last build of that release, newer versions will support every build.
+
 Example:
 
 |   Minecraft version  | Version name | Note |
