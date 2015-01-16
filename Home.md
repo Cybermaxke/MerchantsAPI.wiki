@@ -7,6 +7,11 @@ You can find the builds for the api and all the implementation versions are in t
 #### Which download do I chose?
 It depends on the minecraft version, for the older minor versions is only a implementation for the last build of that release, newer versions will support every build.
 Example:
+
+|   Minecraft version  | Version name | Note |
+|----------------------|--------------|------|
+| 1.8 | v1800 ||
+| 1.8 | v1800 ||
 * 1.8    -> v1800
 * 1.7.10 -> v1710
 * 1.7.9  -> v1709 (no implementation available for build 9 of version 1.7)
