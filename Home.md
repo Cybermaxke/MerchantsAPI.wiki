@@ -16,6 +16,9 @@ Example:
 | 1.7.9  | v1709 | Not available |
 | 1.3.2  | v1320 ||
 
+#### There are only builds for spigot and I am using craftbukkit?
+The implementations are build against spigot builds, but they should work for craftbukkit, if there are any issued, just open a ticket on the issue tracker of github.
+
 ### How to use it?
 ```java
 // Access the merchants api
