@@ -43,6 +43,7 @@ merchant.addListener(new MerchantTradeListener() {
 
 ### How can I access the merchant inside inventory events?
 ```java
+@EventHandler
 public void onInventoryClick(InventoryClickEvent event) {
 	Inventory inventory = event.getInventory();
 
