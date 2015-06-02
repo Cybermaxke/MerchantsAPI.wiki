@@ -5,16 +5,10 @@ The merchants api is a expansion of the bukkit api to be able to create custom m
 ### Download?
 You can find the builds for the api and all the implementation versions are in this [dropbox](https://www.dropbox.com/sh/3fk9117ja3m2lgj/AAA-Coe9653KoUpy1VQZpn3aa?dl=0).
 #### Which download do I chose?
-It depends on the minecraft version, for the older minor versions is only a implementation for the last build of that release, newer versions will support every build.
+I prefer that you choose the 'all' version as it contains all the available implementations, only the required classes will be loaded and if the version isn't available there will be a message send to the console.
 
-Example:
-
-|   Minecraft version  | Version name | Note |
-|----------------------|--------------|------|
-| 1.8    | v1800 ||
-| 1.7.10 | v1710 ||
-| 1.7.9  | v1709 | Not available |
-| 1.3.2  | v1320 ||
+If you want to use a minecraft specific version, you may go ahead and open up your 'craftbukkit', 'spigot' or any other server jar in program that allows you to see the contents like 'winrar' or '7zip' and go to the path
+'net/minecraft/server'. In that path you will see a folder name something like 'V1_8_R3' and you will need to match this version with one of the available plugin versions, in this case will it be 'v18r3'.
 
 #### There are only builds for spigot and I am using craftbukkit?
 The implementations are build against spigot builds, but they should work for craftbukkit, if there are any issued, just open a ticket on the issue tracker of github.
@@ -45,4 +39,23 @@ merchant.addListener(new MerchantTradeListener() {
 	}
 
 });
+```
+
+### How can I access the merchant inside inventory events?
+```java
+public void onInventoryClick(InventoryClickEvent event) {
+	Inventory inventory = event.getInventory();
+
+	// Check the instance, make sure that imported the inventory class from the library
+	// and not the bukkit one (they are named the same), or it won't work
+	if (inventory instanceof MerchantInventory) {
+		MerchantInventory merchantInventory = (MerchantInventory) inventory;
+		// Gets the merchant
+		Merchant merchant = merchantInventory.getMerchant();
+		// Gets the currently selected offer
+		MerchantOffer offer = merchantInventory.getSelectedOffer();
+
+		// Do stuff
+	}
+}
 ```
