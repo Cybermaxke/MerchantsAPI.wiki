@@ -7,8 +7,8 @@ You can find the builds for the api and all the implementation versions are in t
 #### Which download do I chose?
 I prefer that you choose the 'all' version as it contains all the available implementations, only the required classes will be loaded and if the version isn't available there will be a message send to the console.
 
-If you want to use a minecraft specific version, you may go ahead and open up your 'craftbukkit', 'spigot' or any other server jar in program that allows you to see the contents like 'winrar' or '7zip' and go to the path
-'net/minecraft/server'. In that path you will see a folder name something like 'V1_8_R3' and you will need to match this version with one of the available plugin versions, in this case will it be 'v18r3'.
+If you want to use a minecraft specific version, you may go ahead and open up your `craftbukkit`, `spigot` or any other server jar in program that allows you to see the contents like 'winrar' or '7zip' and go to the path
+`net/minecraft/server`. In that path you will see a folder name something like `V1_8_R3` and you will need to match this version with one of the available plugin versions, in this case will it be `v18r3`.
 
 #### There are only builds for spigot and I am using craftbukkit?
 The implementations are build against spigot builds, but they should work for craftbukkit, if there are any issued, just open a ticket on the issue tracker of github.
