@@ -11,7 +11,7 @@ If you want to use a minecraft specific version, you may go ahead and open up yo
 `net/minecraft/server`. In that path you will see a folder name something like `V1_8_R3` and you will need to match this version with one of the available plugin versions, in this case will it be `v18r3`.
 
 #### There are only builds for spigot and I am using craftbukkit?
-The implementations are build against spigot builds, but they should work for craftbukkit, if there are any issued, just open a ticket on the issue tracker of github.
+The implementations are build against spigot builds, but they should work for craftbukkit, if there are any issues, just open a ticket on the issue tracker of github.
 
 ### How to use it?
 ```java
