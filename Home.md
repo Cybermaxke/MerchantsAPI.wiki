@@ -3,7 +3,7 @@
 The merchants api is a expansion of the bukkit api to be able to create custom merchants without any need of an attached entity and being able to modify it.
 
 ### Download?
-You can find the builds for the api and all the implementation versions are in this [dropbox](https://www.dropbox.com/sh/3fk9117ja3m2lgj/AAA-Coe9653KoUpy1VQZpn3aa?dl=0).
+You can find the builds for the api and all the implementation versions are in this [stack](https://cybermaxke.stackstorage.com/s/XtfYWE3GiQhCxj5).
 #### Which download do I chose?
 I prefer that you choose the 'all' version as it contains all the available implementations, only the required classes will be loaded and if the version isn't available there will be a message send to the console.
 
